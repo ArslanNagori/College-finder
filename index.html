@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>College Finder</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body
+  class="min-h-screen flex items-center justify-center bg-cover bg-center p-4 relative"
+  style="background-image: url('https://images.unsplash.com/photo-1562774053-701939374585');"
+>
+
+  <!-- Dark Overlay -->
+  <div class="absolute inset-0 bg-black/60"></div>
+
+  <!-- Main Card -->
+  <div class="relative bg-white/15 backdrop-blur-xl border border-white/30 rounded-2xl shadow-2xl p-8 w-full max-w-3xl">
+
+    <!-- Heading -->
+    <h1 class="text-3xl md:text-4xl font-bold text-white text-center mb-2">
+      🎓 College Finder
+    </h1>
+    <p class="text-white/80 text-center mb-6">
+      Search colleges across the world
+    </p>
+
+    <!-- Search Section -->
+    <div class="flex flex-col md:flex-row gap-4 mb-6">
+
+      <!-- Input -->
+      <input
+        id="countryInput"
+        type="text"
+        placeholder="Enter country name (e.g. USA, UK, Canada)"
+        class="flex-1 px-4 py-3 rounded-xl bg-white/90 focus:outline-none focus:ring-2 focus:ring-indigo-500 text-gray-800"
+      />
+
+      <!-- Button -->
+      <button
+        id="searchBtn"
+        class="px-6 py-3 rounded-xl bg-indigo-600 text-white font-semibold hover:bg-indigo-700 transition shadow-lg"
+      >
+        Search Colleges
+      </button>
+
+    </div>
+
+    <!-- Results Section -->
+    <div
+      id="results"
+      class="space-y-4 max-h-[400px] overflow-y-auto pr-1"
+    >
+
+      <!-- Placeholder -->
+      <div class="bg-white/20 border border-white/30 rounded-xl p-4 text-white text-center">
+        Enter a country and click search to explore universities 🌍
+      </div>
+
+      <!-- JS will inject college cards here -->
+
+    </div>
+
+  </div>
+
+  <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
+  <script src="script.js"></script>
+  
+</body>
+</html>
+
